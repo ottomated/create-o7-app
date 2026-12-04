@@ -5,7 +5,7 @@
 	"devDependencies": {
 		"@sveltejs/adapter-cloudflare": "^9.0.1",
 		"@types/node": "^26.6.11",
-		"wrangler": "^4.170.0",
+		"wrangler": "^4.171.0",
 		"@sveltejs/adapter-auto": null
 	},
 	"pnpm": {
