@@ -113,4 +113,4 @@ try {
 	process.exit(1);
 }
 
-spawnSync(npm_bin('prisma'), ['generate'], { stdio: 'inherit' });
+spawnSync(npm_bin('prisma'), ['generate', '--no-hints'], { stdio: 'inherit' });

@@ -151,4 +151,4 @@ if (res.status !== 0) {
 	process.exit(res.status);
 }
 
-spawnSync(npm_bin('prisma'), ['generate'], { stdio: 'inherit' });
+spawnSync(npm_bin('prisma'), ['generate', '--no-hints'], { stdio: 'inherit' });
