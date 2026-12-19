@@ -1,8 +1,8 @@
 {
 	"dependencies": {
-		"@tanstack/svelte-query": "^6.4.11",
-		"@trpc/client": "^11.37.1",
-		"@trpc/server": "^11.37.1",
+		"@tanstack/svelte-query": "^6.4.12",
+		"@trpc/client": "^11.37.2",
+		"@trpc/server": "^11.37.2",
 		"devalue": "^6.0.4",
 		"trpc-svelte-query": "^3.0.3",
 		"zod": "^4.6.7"
