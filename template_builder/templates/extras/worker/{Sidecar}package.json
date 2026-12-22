@@ -9,10 +9,10 @@
 	},
 	"dependencies": {
 		"common": "workspace:*",
-		"hono": "^5.0.4"
+		"hono": "^5.0.5"
 	},
 	"devDependencies": {
 		"typescript": "^7.1.2",
-		"wrangler": "^4.176.1"
+		"wrangler": "^4.177.0"
 	}
 }

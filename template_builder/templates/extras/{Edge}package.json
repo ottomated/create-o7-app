@@ -3,9 +3,9 @@
 		"typegen": "wrangler types src/worker-configuration.d.ts"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-cloudflare": "^10.0.1",
+		"@sveltejs/adapter-cloudflare": "^10.0.2",
 		"@types/node": "^26.6.12",
-		"wrangler": "^4.176.1",
+		"wrangler": "^4.177.0",
 		"@sveltejs/adapter-auto": null
 	},
 	"pnpm": {
