@@ -12,7 +12,7 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@sveltejs/adapter-auto": "^10.0.0",
-		"@sveltejs/kit": "^3.6.0",
+		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"autoprefixer": "^10.7.1",
 		"eslint": "^10.17.0",
