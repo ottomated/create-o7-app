@@ -1,6 +1,6 @@
 {
 	"dependencies": {
-		"@tanstack/svelte-query": "^6.4.12",
+		"@tanstack/svelte-query": "^6.4.13",
 		"@trpc/client": "^11.37.2",
 		"@trpc/server": "^11.37.2",
 		"devalue": "^6.0.4",

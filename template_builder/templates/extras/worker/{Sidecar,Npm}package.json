@@ -9,7 +9,7 @@
 	},
 	"dependencies": {
 		"common": "^0.0.0",
-		"hono": "^5.0.5"
+		"hono": "^5.0.6"
 	},
 	"devDependencies": {
 		"typescript": "^7.1.2",
